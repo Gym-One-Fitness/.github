@@ -6,17 +6,36 @@ We’re building an iOS and Android app for Gym One Fitness members and a web wo
 
 Our first goal is to let members log a workout without a signal, sync it once when they reconnect and book a class that appears immediately on the gym’s roster.
 
-[Visit the gym](https://gymonefitness.co.uk/) · [Release roadmap](#release-roadmap) · [Delivery plan](#delivery-plan) · [Technology](#technology)
+[Features and URLs](#features-and-urls) · [Release roadmap](#release-roadmap) · [Delivery plan](#delivery-plan) · [Technology](#technology) · [GitHub projects](#follow-the-work)
 
-## What the first release will do
+## Features and URLs
 
-| For members | For gym administrators |
-| --- | --- |
-| Build a routine, start a rest timer and record sets and reps offline. | Maintain the exercise library and publish gym announcements. |
-| Follow progress with measurements, goals and personal records. | Manage member accounts and onboard staff and personal trainers. |
-| Show a digital membership card, review visits and book or cancel a class. | Publish class times, set capacity and see bookings and cancellations on one roster. |
+**Available today** · [Gym website](https://gymonefitness.co.uk/) · [Membership options](https://gymonefitness.co.uk/membership-types/) · [Personal trainers](https://gymonefitness.co.uk/our-trainers/) · [Gym rules](https://gymonefitness.co.uk/gym-rules/) · [Contact the gym](https://gymonefitness.co.uk/contact-us/)
 
-Members will be able to register before joining the gym. Membership checks will apply to entry and eligible classes. Essential web administration will launch alongside the mobile app.
+### Mobile app · iOS and Android
+
+The first release will let you register before joining the gym. You’ll need an eligible membership for gym entry and certain classes. App Store and Google Play links will appear here when the apps are available.
+
+- **Plan and log workouts.** Browse exercises, build reusable routines, time rest periods and log sets, reps and weights offline.
+- **Track progress.** Review workout history, personal bests and measurement charts against your goals.
+- **Visit the gym.** Show your QR membership card to the scanner and review past visits.
+- **Book a class.** Check availability, reserve or cancel a place and get reminders and gym announcements.
+
+### Website and portals
+
+These are **planned web addresses**. The current website will stay at the same address when the new public pages launch.
+
+| Who it’s for | URL | What you’ll be able to do | First release |
+| --- | --- | --- | --- |
+| Administrators | `https://gymonefitness.co.uk/admin` | Invite staff and trainers, manage memberships and exercises, publish classes and view rosters. | v1.0 |
+| Reception and staff | `https://gymonefitness.co.uk/staff` | Verify memberships, check people in, manage guest passes and update bookings and waiting lists. | v2.0 |
+| Personal trainers | `https://gymonefitness.co.uk/trainer` | Manage availability, appointments, assigned clients and attendance. Programme editing and coaching messages follow in v4.0. | v2.0 |
+| Everyone | [gymonefitness.co.uk](https://gymonefitness.co.uk/) | Compare plans, explore facilities and services, check the timetable and join online. | v3.0 redesign |
+| Customers | `https://gymonefitness.co.uk/account` | Manage bookings, payments and membership details, follow programmes and review private progress and wellness records. | v4.0 |
+
+### Shared services
+
+The apps will use `https://auth.gymonefitness.co.uk` for sign-in and `https://api.gymonefitness.co.uk` for shared records. For example, when you cancel a class on your phone, the administrator’s roster will update too. You’ll access both services through the app or website.
 
 ## Release roadmap
 
@@ -80,7 +99,5 @@ The dates accumulate the shorter and longer estimates in release order. That’s
 We’ll test screen readers, larger text, keyboard navigation and light and dark themes throughout delivery. Workout and progress records will be private by default.
 
 ## Follow the work
-
-For current gym information, visit [Gym One Fitness](https://gymonefitness.co.uk/).
 
 **Contributors with access** can open the [v1.0 delivery project](https://github.com/orgs/Gym-One-Fitness/projects/1) or browse [organisation projects](https://github.com/orgs/Gym-One-Fitness/projects). The delivery board is private.
